@@ -1,0 +1,44 @@
+Task 1
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+Visiting order: A, C, B, E, G, F, D
+Details:
+Starting from ((A)), we go to C. In ((C)) we already went to A, so we go to B.
+In ((B)), we already went to A and C, so we go to E. In ((E)), we go to G.
+In ((G)), we go to F. In ((F)) we already went ot G and E, so we go back to G.
+Back to ((G)), there are no new places, so we back to E. Back to ((E)), there aren't any new places. So we back to B.
+Back to ((B)), also no new places, so we back to C. Back to ((C)), we already went to A and B so D is left, we go to D.
+-----------------------------------------------------------------------------------------------------------------------
+Task 2 (Breadth First Search)
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+Visiting order: A, C, B, D, E, G, F
+Details:
+Starting from ((A)), we go to the neighboring nodes: C, B and D. Then in ((C)) level, there isn't any new nodes.
+We go to ((B)) level, going to E, then G. As these are the neighboring nodes of B. Going to ((D)) level, no new nodes.
+Going to ((E)) level, there is F. And for G there isn't any new nodes. Same for F.
+----------------------------------------------------------------------------------------------------------------------
+Task 4:
+Edinburgh ->
+Edinburgh: 0 | Perth : 100 | Stirling: 50 | Glasgow: 70 | Dundee: Infinity
+Stirling ->
+Edinburgh: 0 | Perth : 90 | Stirling: 50 | Glasgow: 70 | Dundee: Infinity
+Perth ->
+Edinburgh: 0 | Perth : 90 | Stirling: 50 | Glasgow: 70 | Dundee: 150
+Shortest Path: Edinburgh -> Stirling -> Perth -> Dundee
+
+
+
+
